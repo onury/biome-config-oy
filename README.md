@@ -8,7 +8,7 @@ retired `eslint-config-oy` (the projects moved from ESLint to Biome).
 ```jsonc
 // biome.json
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.0/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "extends": ["biome-config-oy"],
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
   "files": { "includes": ["src/**/*.ts", "test/**/*.ts", "*.ts"] }
